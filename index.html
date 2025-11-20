@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming AI Chatbot</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Link to the separated custom CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 flex flex-col h-screen">
+
+    <!-- Header -->
+    <header class="flex-shrink-0 bg-white dark:bg-gray-800 shadow-md p-4 border-b border-gray-200 dark:border-gray-700">
+        <h1 class="text-xl font-bold text-indigo-600 dark:text-indigo-400 flex items-center">
+            <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path>
+            </svg>
+            Programming AI Chatbot
+        </h1>
+        <p class="text-sm text-gray-500 dark:text-gray-400 mt-1">Simulates responses based on keywords: try "Python" or "Array".</p>
+    </header>
+
+    <!-- Chat Area -->
+    <main id="chat-area" class="flex-grow chat-container p-4 md:p-6 space-y-4">
+        <!-- Initial Welcome Message -->
+        <div id="welcome-message" class="flex items-center justify-center h-full">
+            <div class="text-center p-8 bg-white dark:bg-gray-800 rounded-xl shadow-lg border border-gray-200 dark:border-gray-700 max-w-lg">
+                <h2 class="text-2xl font-semibold mb-3 text-indigo-600 dark:text-indigo-400">Welcome to Programming AI Chatbot</h2>
+                <p class="text-gray-600 dark:text-gray-400 mb-6">
+                    I'm running entirely in your browser without any external APIs. I have a few pre-programmed answers.
+                </p>
+                <div class="space-y-2 text-left text-sm text-gray-500 dark:text-gray-500">
+                    <p><strong>Try one of these keywords:</strong></p>
+                    <ul class="list-disc list-inside ml-4">
+                        <li>"Python" (e.g., "What is Python?")</li>
+                        <li>"Array" (e.g., "Tell me about Arrays in programming.")</li>
+                        <li>"Recursion" (e.g., "Explain recursion.")</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Input Form -->
+    <footer class="flex-shrink-0 p-4 md:p-6 bg-white dark:bg-gray-800 border-t border-gray-200 dark:border-gray-700">
+        <form id="chat-form" class="flex space-x-3">
+            <input
+                type="text"
+                id="chat-input"
+                placeholder="Ask a question (e.g., 'Python')..."
+                class="flex-grow p-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-indigo-500 focus:border-indigo-500 dark:bg-gray-700 dark:text-white dark:placeholder-gray-400 shadow-inner text-sm"
+            />
+            <button
+                type="submit"
+                id="send-button"
+                class="px-5 py-3 rounded-lg text-white font-semibold transition duration-200 shadow-md bg-indigo-600 hover:bg-indigo-700 dark:hover:bg-indigo-600 hover:shadow-lg transform hover:scale-[1.01]"
+            >
+                Send
+            </button>
+        </form>
+    </footer>
+
+    <!-- Link to the separated JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>

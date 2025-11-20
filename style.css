@@ -1,0 +1,18 @@
+/* Custom styles for appearance */
+body {
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+}
+/* Ensure the main chat area fills the space and respects mobile viewport */
+.chat-container {
+  height: calc(100vh - 6rem - 6.5rem); /* Adjust based on header/footer heights */
+  overflow-y: auto;
+}
+.animate-pulse {
+  animation: pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .5; }
+}
